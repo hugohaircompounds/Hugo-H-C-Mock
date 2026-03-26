@@ -1,0 +1,126 @@
+/* ================================================================
+   HAIR & COMPOUNDS — DESIGN TOKENS
+   Component CSS must ONLY reference semantic tokens (--color-*,
+   --font-*, --space-*, --text-*, etc.). Primitive tokens
+   (--primitive-*) are for building the semantic layer only.
+   ================================================================ */
+
+/* ============================================================
+   TIER 1: PRIMITIVE TOKENS
+   Raw values — never reference these directly in components.
+   ============================================================ */
+:root {
+  /* Background primitives */
+  --primitive-black-warm:    #1f1e1b;   /* D-01: primary dark background */
+  --primitive-black-deep:    #161512;   /* deeper than primary, for overlays */
+
+  /* Gold primitives — warm gold scale (derived from luxury gold analysis) */
+  --primitive-gold-200:      #e6c97a;   /* light gold / border highlight */
+  --primitive-gold-400:      #c9973a;   /* muted/subdued gold */
+  --primitive-gold-500:      #c8943a;   /* base warm gold — D-02 */
+  --primitive-gold-600:      #b8831f;   /* hover state / darker gold */
+  --primitive-gold-700:      #9e6e12;   /* active state / deep gold */
+
+  /* Cream white primitives — D-03 */
+  --primitive-cream-100:     #f9f5ee;   /* warmest cream — primary text */
+  --primitive-cream-200:     #e8e2d6;   /* muted cream — secondary text */
+  --primitive-cream-300:     #c8bfaf;   /* faint cream — disabled / placeholder */
+
+  /* Neutral / surface primitives */
+  --primitive-surface-1:     #2a2925;   /* card background, elevated surfaces */
+  --primitive-surface-2:     #353330;   /* input backgrounds, subtle panels */
+  --primitive-border:        #3d3b37;   /* dividers, borders */
+
+  /* ============================================================
+     TIER 2: SEMANTIC TOKENS
+     Functional aliases — ALWAYS use these in component CSS.
+     ============================================================ */
+
+  /* Color — backgrounds */
+  --color-bg-primary:        var(--primitive-black-warm);
+  --color-bg-elevated:       var(--primitive-surface-1);
+  --color-bg-input:          var(--primitive-surface-2);
+  --color-bg-overlay:        var(--primitive-black-deep);
+
+  /* Color — accent (gold) */
+  --color-accent:            var(--primitive-gold-500);
+  --color-accent-hover:      var(--primitive-gold-600);
+  --color-accent-active:     var(--primitive-gold-700);
+  --color-accent-muted:      var(--primitive-gold-400);
+  --color-accent-border:     var(--primitive-gold-200);
+
+  /* Color — text */
+  --color-text-primary:      var(--primitive-cream-100);
+  --color-text-secondary:    var(--primitive-cream-200);
+  --color-text-muted:        var(--primitive-cream-300);
+  --color-text-accent:       var(--primitive-gold-500);
+
+  /* Color — borders */
+  --color-border:            var(--primitive-border);
+  --color-border-accent:     var(--primitive-gold-200);
+
+  /* Typography — families */
+  --font-display:            'Playfair Display Variable', Georgia, serif;
+  --font-body:               'DM Sans Variable', system-ui, sans-serif;
+
+  /* Typography — scale (Major Third: 1.25 ratio) */
+  --text-xs:    0.64rem;    /*  ~10.2px */
+  --text-sm:    0.8rem;     /*  ~12.8px */
+  --text-base:  1rem;       /*   16px   */
+  --text-md:    1.25rem;    /*   20px   */
+  --text-lg:    1.563rem;   /*   25px   */
+  --text-xl:    1.953rem;   /*   31.3px */
+  --text-2xl:   2.441rem;   /*   39px   */
+  --text-3xl:   3.052rem;   /*   48.8px */
+  --text-4xl:   3.815rem;   /*   61px   */
+
+  /* Typography — weights */
+  --font-weight-light:       300;
+  --font-weight-regular:     400;
+  --font-weight-medium:      500;
+  --font-weight-semibold:    600;
+  --font-weight-bold:        700;
+
+  /* Typography — line heights */
+  --leading-tight:           1.15;
+  --leading-snug:            1.35;
+  --leading-normal:          1.55;
+  --leading-relaxed:         1.75;
+
+  /* Spacing scale (4px base) */
+  --space-1:    0.25rem;    /*   4px */
+  --space-2:    0.5rem;     /*   8px */
+  --space-3:    0.75rem;    /*  12px */
+  --space-4:    1rem;       /*  16px */
+  --space-5:    1.25rem;    /*  20px */
+  --space-6:    1.5rem;     /*  24px */
+  --space-8:    2rem;       /*  32px */
+  --space-10:   2.5rem;     /*  40px */
+  --space-12:   3rem;       /*  48px */
+  --space-16:   4rem;       /*  64px */
+  --space-20:   5rem;       /*  80px */
+  --space-24:   6rem;       /*  96px */
+  --space-32:   8rem;       /* 128px */
+
+  /* Layout */
+  --container-max:           1440px;
+  --container-inner:         1200px;
+
+  /* Border radius */
+  --radius-sm:               4px;
+  --radius-md:               8px;
+  --radius-lg:               12px;
+  --radius-full:             9999px;
+
+  /* Transitions */
+  --transition-fast:         150ms ease;
+  --transition-normal:       250ms ease;
+  --transition-slow:         400ms ease;
+
+  /* Z-index scale */
+  --z-base:    0;
+  --z-above:   10;
+  --z-nav:     100;
+  --z-modal:   1000;
+  --z-toast:   9999;
+}
