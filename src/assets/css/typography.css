@@ -1,0 +1,76 @@
+/* ================================================================
+   HAIR & COMPOUNDS — TYPOGRAPHY
+   Font family assignments and type scale utility classes.
+   All values reference semantic tokens from tokens.css.
+   ================================================================ */
+
+/* Heading defaults — serif display font (D-04: Playfair Display) */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--leading-tight);
+  color: var(--color-text-primary);
+}
+
+/* Heading scale */
+h1 { font-size: var(--text-4xl); }
+h2 { font-size: var(--text-3xl); }
+h3 { font-size: var(--text-2xl); }
+h4 { font-size: var(--text-xl); }
+h5 { font-size: var(--text-lg); }
+h6 { font-size: var(--text-md); }
+
+/* Display text — for hero headlines, oversized headings */
+.hc-text-display {
+  font-family: var(--font-display);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--leading-tight);
+}
+
+/* Body text utility classes */
+.hc-text-body {
+  font-family: var(--font-body);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--leading-normal);
+}
+
+.hc-text-body--small {
+  font-size: var(--text-sm);
+}
+
+.hc-text-body--large {
+  font-size: var(--text-md);
+}
+
+/* Accent text — gold colored, used for labels and highlights */
+.hc-text-accent {
+  color: var(--color-text-accent);
+}
+
+/* Muted text — reduced emphasis */
+.hc-text-muted {
+  color: var(--color-text-muted);
+}
+
+/* Secondary text */
+.hc-text-secondary {
+  color: var(--color-text-secondary);
+}
+
+/* Font size utilities (hc- prefixed per D-08) */
+.hc-text-xs   { font-size: var(--text-xs); }
+.hc-text-sm   { font-size: var(--text-sm); }
+.hc-text-base { font-size: var(--text-base); }
+.hc-text-md   { font-size: var(--text-md); }
+.hc-text-lg   { font-size: var(--text-lg); }
+.hc-text-xl   { font-size: var(--text-xl); }
+.hc-text-2xl  { font-size: var(--text-2xl); }
+.hc-text-3xl  { font-size: var(--text-3xl); }
+.hc-text-4xl  { font-size: var(--text-4xl); }
+
+/* Font weight utilities */
+.hc-font-light    { font-weight: var(--font-weight-light); }
+.hc-font-regular  { font-weight: var(--font-weight-regular); }
+.hc-font-medium   { font-weight: var(--font-weight-medium); }
+.hc-font-semibold { font-weight: var(--font-weight-semibold); }
+.hc-font-bold     { font-weight: var(--font-weight-bold); }

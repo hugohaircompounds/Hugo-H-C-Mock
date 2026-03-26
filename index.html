@@ -3,10 +3,40 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hair &amp; Compounds</title>
+  <title>Hair &amp; Compounds — Premium Wholesale Hair Extensions</title>
+
+  <!-- Font preloads — must come before stylesheet link (D-06) -->
+  <link rel="preload" href="/assets/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Vite injects CSS/JS here in dev; build injects hashed bundle links -->
   <script type="module" src="/src/assets/js/main.js"></script>
 </head>
-<body>
-  <p>Placeholder — replaced in Plan 02</p>
+<body class="hc-page">
+
+  <!-- HEADER ZONE — Phase 2 nav slots here -->
+  <header class="hc-site-header" role="banner">
+    <!-- hc-nav section goes here in Phase 2 -->
+  </header>
+
+  <!-- MAIN CONTENT — Phase 3+ sections slot here -->
+  <main class="hc-main" id="main-content">
+    <!-- Demo content to verify tokens are working -->
+    <section class="hc-section" style="padding: var(--space-16) var(--space-6);">
+      <h1>Hair &amp; Compounds</h1>
+      <p class="hc-text-body--large" style="margin-top: var(--space-4); max-width: var(--container-inner);">
+        Premium wholesale hair extensions — design token system active.
+      </p>
+      <p class="hc-text-accent" style="margin-top: var(--space-2);">
+        Gold accent text using semantic token.
+      </p>
+    </section>
+  </main>
+
+  <!-- FOOTER ZONE — Phase 2 footer slots here -->
+  <footer class="hc-site-footer" role="contentinfo">
+    <!-- hc-footer section goes here in Phase 2 -->
+  </footer>
+
 </body>
 </html>
