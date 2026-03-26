@@ -34,7 +34,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 **Plans**: 2 plans
 
 Plans:
-- [ ] 01-01-PLAN.md — Scaffold Vite 8 project with dependencies and Shopify-mirror directory structure
+- [x] 01-01-PLAN.md — Scaffold Vite 8 project with dependencies and Shopify-mirror directory structure
 - [ ] 01-02-PLAN.md — Design token system, typography, base CSS, and HTML page shells
 
 ### Phase 2: Global Components
@@ -114,7 +114,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/2 | Planning complete | - |
+| 1. Foundation | 1/2 | In Progress|  |
 | 2. Global Components | 0/TBD | Not started | - |
 | 3. Homepage | 0/TBD | Not started | - |
 | 4. Collection Page | 0/TBD | Not started | - |

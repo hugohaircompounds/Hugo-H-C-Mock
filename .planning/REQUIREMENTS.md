@@ -10,7 +10,7 @@ Requirements for the static mock release. Each maps to roadmap phases.
 ### Foundation
 
 - [ ] **FOUND-01**: Site uses a dark & gold design token system via CSS custom properties (backgrounds, accents, typography colors, spacing scale)
-- [ ] **FOUND-02**: File structure mirrors Shopify theme architecture (sections/, snippets/, assets/ pattern) for seamless future Liquid conversion
+- [x] **FOUND-02**: File structure mirrors Shopify theme architecture (sections/, snippets/, assets/ pattern) for seamless future Liquid conversion
 - [ ] **FOUND-03**: All CSS classes use `hc-` namespace prefix to prevent collisions with Shopify theme globals
 - [ ] **FOUND-04**: Typography system uses premium font pairing (serif headings + sans-serif body) with FOUT prevention
 
@@ -103,7 +103,7 @@ Which phases cover which requirements. Updated during roadmap creation.
 | Requirement | Phase | Status |
 |-------------|-------|--------|
 | FOUND-01 | Phase 1 | Pending |
-| FOUND-02 | Phase 1 | Pending |
+| FOUND-02 | Phase 1 | Complete |
 | FOUND-03 | Phase 1 | Pending |
 | FOUND-04 | Phase 1 | Pending |
 | NAV-01 | Phase 2 | Pending |
