@@ -1,0 +1,64 @@
+# Project State
+
+## Project Reference
+
+See: .planning/PROJECT.md (updated 2026-03-26)
+
+**Core value:** The site must make Hair & Compounds feel like the premium, trustworthy wholesale supplier it is — visitors should immediately feel they're dealing with a high-end, professional brand and be able to browse and understand the product catalog effortlessly.
+**Current focus:** Phase 1 — Foundation
+
+## Current Position
+
+Phase: 1 of 7 (Foundation)
+Plan: 0 of TBD in current phase
+Status: Ready to plan
+Last activity: 2026-03-26 — Roadmap created, 7 phases derived from 28 v1 requirements
+
+Progress: [░░░░░░░░░░] 0%
+
+## Performance Metrics
+
+**Velocity:**
+- Total plans completed: 0
+- Average duration: -
+- Total execution time: 0 hours
+
+**By Phase:**
+
+| Phase | Plans | Total | Avg/Plan |
+|-------|-------|-------|----------|
+| - | - | - | - |
+
+**Recent Trend:**
+- Last 5 plans: none yet
+- Trend: -
+
+*Updated after each plan completion*
+
+## Accumulated Context
+
+### Decisions
+
+Decisions are logged in PROJECT.md Key Decisions table.
+Recent decisions affecting current work:
+
+- [Init]: Build as static HTML/CSS/JS (not directly in Shopify) to eliminate Figma-to-Shopify handoff friction
+- [Init]: Dark & gold color scheme for luxury wholesale positioning
+- [Init]: Smooth scroll animations (GSAP + Lenis) over dramatic 3D effects
+- [Init]: 4 core pages + 3 education pages for v1 mock
+
+### Pending Todos
+
+None yet.
+
+### Blockers/Concerns
+
+- [Pre-Phase 4]: Filter categories (length, texture, color, method) must be validated against live H&C Shopify product tag structure before collection filter UI is finalized
+- [Pre-Phase 6]: Available photography assets for lab showcase, color guide swatches, and texture guide imagery should be audited before committing Phase 6 scope
+- [Pre-Phase 3]: Animation budget (which sections get scroll reveals vs. static presentation) should be agreed before Phase 3, not during Phase 7
+
+## Session Continuity
+
+Last session: 2026-03-26
+Stopped at: Roadmap created and written to .planning/ROADMAP.md — ready to plan Phase 1
+Resume file: None
