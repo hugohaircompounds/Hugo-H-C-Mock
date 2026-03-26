@@ -12,18 +12,17 @@ The site must make Hair & Compounds feel like the premium, trustworthy wholesale
 
 ### Validated
 
-(None yet — ship to validate)
+- [x] Premium dark & gold visual identity with luxurious aesthetic — Validated in Phase 1: Foundation (design token system with #1f1e1b background, gold accent scale, cream text)
+- [x] Shopify-compatible HTML/CSS/JS structure for future Liquid conversion — Validated in Phase 1: Foundation (src/ mirrors Shopify theme architecture, hc- namespace prefix on all classes)
 
 ### Active
 
-- [ ] Premium dark & gold visual identity with luxurious aesthetic
 - [ ] Smooth scroll animations (parallax, fade/slide-in, hover states)
 - [ ] Homepage with hero banner, collection browsing, about teaser, testimonials
 - [ ] Collection page with product grid and filtering
 - [ ] Product detail page with images, variants, and add-to-cart
 - [ ] About / Our Story page with brand story, lab, production, quality messaging
 - [ ] Responsive design (mobile, tablet, desktop)
-- [ ] Shopify-compatible HTML/CSS/JS structure for future Liquid conversion
 - [ ] Navigation with links to collections, guides, about, contact
 
 ### Out of Scope
@@ -55,8 +54,8 @@ The site must make Hair & Compounds feel like the premium, trustworthy wholesale
 
 | Decision | Rationale | Outcome |
 |----------|-----------|---------|
-| Build as static HTML/CSS/JS, not directly in Shopify | Eliminates Figma-to-Shopify handoff pain; allows rapid iteration | — Pending |
-| Dark & gold color scheme | Premium luxury positioning for wholesale hair extension brand | — Pending |
+| Build as static HTML/CSS/JS, not directly in Shopify | Eliminates Figma-to-Shopify handoff pain; allows rapid iteration | Validated Phase 1 |
+| Dark & gold color scheme | Premium luxury positioning for wholesale hair extension brand | Validated Phase 1 |
 | Smooth scroll animations over dramatic 3D effects | Feels premium without being overwhelming; better performance | — Pending |
 | 4 core pages for v1 mock | Homepage, Collection, Product Detail, About cover the key user journeys | — Pending |
 
@@ -78,4 +77,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-03-26 after initialization*
+*Last updated: 2026-03-26 after Phase 1 completion*
