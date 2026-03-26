@@ -31,7 +31,11 @@ Decimal phases appear between their surrounding integers in numeric order.
   2. The file directory mirrors Shopify's sections/, snippets/, assets/, layout/ structure — a Shopify CLI init would slot these files in without renaming
   3. Every CSS class on the page carries the `hc-` namespace prefix — no class names match Shopify Dawn globals
   4. Headings render in the serif typeface and body text in the sans-serif typeface with no flash of unstyled text on page load
-**Plans**: TBD
+**Plans**: 2 plans
+
+Plans:
+- [ ] 01-01-PLAN.md — Scaffold Vite 8 project with dependencies and Shopify-mirror directory structure
+- [ ] 01-02-PLAN.md — Design token system, typography, base CSS, and HTML page shells
 
 ### Phase 2: Global Components
 **Goal**: Sticky header, footer, and reusable product card snippet are built once and shared across all pages so navigation and card UI are consistent everywhere
@@ -110,7 +114,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/TBD | Not started | - |
+| 1. Foundation | 0/2 | Planning complete | - |
 | 2. Global Components | 0/TBD | Not started | - |
 | 3. Homepage | 0/TBD | Not started | - |
 | 4. Collection Page | 0/TBD | Not started | - |
