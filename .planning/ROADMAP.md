@@ -12,7 +12,7 @@ Build a premium static HTML/CSS/JS mock of haircompounds.com — foundation firs
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Foundation** - Design token system, Vite build tooling, Shopify-mirror file structure, global shell
+- [x] **Phase 1: Foundation** - Design token system, Vite build tooling, Shopify-mirror file structure, global shell (completed 2026-03-26)
 - [ ] **Phase 2: Global Components** - Sticky header, footer, product card snippet — shared across all pages
 - [ ] **Phase 3: Homepage** - Hero, collection grid, testimonials, lookbook — primary stakeholder review artifact
 - [ ] **Phase 4: Collection Page** - Product grid with faceted filter controls
@@ -35,7 +35,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 Plans:
 - [x] 01-01-PLAN.md — Scaffold Vite 8 project with dependencies and Shopify-mirror directory structure
-- [ ] 01-02-PLAN.md — Design token system, typography, base CSS, and HTML page shells
+- [x] 01-02-PLAN.md — Design token system, typography, base CSS, and HTML page shells
 
 ### Phase 2: Global Components
 **Goal**: Sticky header, footer, and reusable product card snippet are built once and shared across all pages so navigation and card UI are consistent everywhere
@@ -114,7 +114,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 1/2 | In Progress|  |
+| 1. Foundation | 2/2 | Complete   | 2026-03-26 |
 | 2. Global Components | 0/TBD | Not started | - |
 | 3. Homepage | 0/TBD | Not started | - |
 | 4. Collection Page | 0/TBD | Not started | - |
