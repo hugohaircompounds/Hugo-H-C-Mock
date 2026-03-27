@@ -1,0 +1,30 @@
+<!-- HEADER — src/sections/header.html (reference template)
+     This HTML is inlined into each page shell's <header> zone. -->
+<div class="hc-header__inner">
+  <a href="/" class="hc-header__wordmark">HAIR &amp; COMPOUNDS</a>
+
+  <nav class="hc-header__nav" aria-label="Main navigation">
+    <a href="/collection.html" class="hc-nav__link">Collections</a>
+    <a href="/page.html" class="hc-nav__link">About</a>
+    <a href="/page.html" class="hc-nav__link">Guides</a>
+    <a href="/page.html" class="hc-nav__link">Contact</a>
+  </nav>
+
+  <div class="hc-header__actions">
+    <a href="/page.html" class="hc-cta-btn hc-header__cta-desktop">Get a Quote</a>
+    <button type="button" class="hc-hamburger" aria-label="Open navigation menu" aria-expanded="false">
+      <span class="hc-hamburger__line"></span>
+      <span class="hc-hamburger__line"></span>
+      <span class="hc-hamburger__line"></span>
+    </button>
+  </div>
+</div>
+
+<!-- Mobile overlay menu — D-09 -->
+<div class="hc-mobile-menu" aria-hidden="true">
+  <a href="/collection.html" class="hc-mobile-menu__link" style="--stagger-index: 0;">Collections</a>
+  <a href="/page.html" class="hc-mobile-menu__link" style="--stagger-index: 1;">About</a>
+  <a href="/page.html" class="hc-mobile-menu__link" style="--stagger-index: 2;">Guides</a>
+  <a href="/page.html" class="hc-mobile-menu__link" style="--stagger-index: 3;">Contact</a>
+  <a href="/page.html" class="hc-cta-btn hc-mobile-menu__link" style="--stagger-index: 4;">Get a Quote</a>
+</div>

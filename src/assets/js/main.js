@@ -12,3 +12,8 @@ import '@fontsource-variable/dm-sans/wght.css';
 import '../css/tokens.css';
 import '../css/base.css';
 import '../css/typography.css';
+import '../css/header.css';
+
+// JS modules
+import './header-scroll.js';
+import './mobile-menu.js';
