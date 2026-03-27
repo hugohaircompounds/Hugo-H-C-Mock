@@ -12,6 +12,8 @@ export default defineConfig({
         collection: resolve(import.meta.dirname, 'collection.html'),
         product:    resolve(import.meta.dirname, 'product.html'),
         page:       resolve(import.meta.dirname, 'page.html'),
+        guides:     resolve(import.meta.dirname, 'guides.html'),
+        contact:    resolve(import.meta.dirname, 'contact.html'),
       },
     },
   },
