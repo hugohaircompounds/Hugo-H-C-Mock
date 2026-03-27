@@ -2,16 +2,16 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: verifying
-stopped_at: Phase 2 context gathered
-last_updated: "2026-03-27T15:04:28.393Z"
-last_activity: 2026-03-26
+status: executing
+stopped_at: "Completed 02-01-PLAN.md"
+last_updated: "2026-03-27T15:43:00.000Z"
+last_activity: 2026-03-27 -- Phase 02 Plan 01 completed (sticky header component)
 progress:
   total_phases: 7
   completed_phases: 1
-  total_plans: 2
-  completed_plans: 2
-  percent: 0
+  total_plans: 4
+  completed_plans: 3
+  percent: 14
 ---
 
 # Project State
@@ -21,39 +21,41 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-26)
 
 **Core value:** The site must make Hair & Compounds feel like the premium, trustworthy wholesale supplier it is — visitors should immediately feel they're dealing with a high-end, professional brand and be able to browse and understand the product catalog effortlessly.
-**Current focus:** Phase 01 — foundation
+**Current focus:** Phase 02 — global-components
 
 ## Current Position
 
-Phase: 2
-Plan: Not started
-Status: Phase complete — ready for verification
-Last activity: 2026-03-26
+Phase: 02 (global-components) — EXECUTING
+Plan: 2 of 2
+Status: Executing Phase 02 — Plan 01 complete, Plan 02 queued
+Last activity: 2026-03-27 -- Phase 02 Plan 01 complete (sticky header component)
 
-Progress: [░░░░░░░░░░] 0%
+Progress: [█░░░░░░░░░] 14%
 
 ## Performance Metrics
 
 **Velocity:**
 
-- Total plans completed: 0
-- Average duration: -
-- Total execution time: 0 hours
+- Total plans completed: 3
+- Average duration: ~3 min
+- Total execution time: ~0.1 hours
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| - | - | - | - |
+| 01-foundation | 2 plans | ~8 min | ~4 min |
+| 02-global-components | 1/2 plans | ~2 min | ~2 min |
 
 **Recent Trend:**
 
-- Last 5 plans: none yet
-- Trend: -
+- Last 5 plans: foundation P01 (4 min), foundation P02 (4 min), global-components P01 (2 min)
+- Trend: improving
 
 *Updated after each plan completion*
-| Phase 01-foundation P01 | 4 | 2 tasks | 17 files |
+| Phase 01-foundation P01 | 4min | 2 tasks | 17 files |
 | Phase 01-foundation P02 | 4min | 2 tasks | 7 files |
+| Phase 02-global-components P01 | 2min | 2 tasks | 9 files |
 
 ## Accumulated Context
 
@@ -71,6 +73,9 @@ Recent decisions affecting current work:
 - [Phase 01-foundation]: Windows path with spaces requires node node_modules/vite/bin/vite.js build instead of npx vite build — document in all future plans
 - [Phase 01-foundation]: Two-tier CSS token system: --primitive-* for raw values, semantic --color-*/--font-*/--space-* for component use — enforced by naming convention and comment block
 - [Phase 01-foundation]: Font preload crossorigin attribute required (bare, no value) — missing it causes browser to silently ignore preload
+- [Phase 02-global-components P01]: Mobile overlay uses CSS display:none->flex toggle (not visibility) so stagger keyframes replay on every open across all browsers
+- [Phase 02-global-components P01]: Scroll threshold derived from first hero section offsetHeight (falls back to 80px) — keeps header transparent across full hero on any page height
+- [Phase 02-global-components P01]: About/Guides/Contact nav links point to /page.html until dedicated pages built in Phase 6
 
 ### Pending Todos
 
@@ -84,6 +89,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-27T15:04:28.390Z
-Stopped at: Phase 2 context gathered
-Resume file: .planning/phases/02-global-components/02-CONTEXT.md
+Last session: 2026-03-27T15:43:00.000Z
+Stopped at: "Completed 02-01-PLAN.md"
+Resume file: .planning/phases/02-global-components/02-02-PLAN.md
