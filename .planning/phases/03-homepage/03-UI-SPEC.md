@@ -5,6 +5,7 @@ status: draft
 shadcn_initialized: false
 preset: none
 created: 2026-03-27
+revised: 2026-03-27
 ---
 
 # Phase 3 — UI Design Contract: Homepage
@@ -57,17 +58,21 @@ Source: tokens.css spacing scale, 03-CONTEXT.md D-02, STATE.md Phase 2 decisions
 
 All type uses the two existing font families. No new fonts introduced.
 
+**Scale: 4 sizes, 2 weights maximum.**
+
 | Role | Element / Class | Font Family | Size Token | Size (px) | Weight Token | Weight | Line Height Token | Line Height |
 |------|----------------|-------------|------------|-----------|--------------|--------|-------------------|-------------|
 | Hero display headline | `.hc-text-display` on `<h1>` | Playfair Display | `--text-4xl` | ~61px | `--font-weight-bold` | 700 | `--leading-tight` | 1.15 |
 | Section heading | `<h2>` | Playfair Display | `--text-3xl` | ~49px | `--font-weight-bold` | 700 | `--leading-tight` | 1.15 |
-| Hero subline / body large | `.hc-text-body--large` | DM Sans | `--text-md` | 20px | `--font-weight-regular` | 400 | `--leading-normal` | 1.55 |
-| Body default | `.hc-text-body` | DM Sans | `--text-base` | 16px | `--font-weight-regular` | 400 | `--leading-normal` | 1.55 |
-| Label / caption / attribution | — | DM Sans | `--text-sm` | ~13px | `--font-weight-regular` | 400 | `--leading-snug` | 1.35 |
-| Accent label (gold) | `.hc-text-accent` | DM Sans | `--text-sm` | ~13px | `--font-weight-medium` | 500 | `--leading-snug` | 1.35 |
+| Body default / hero subline / testimonial quote | `.hc-text-body` | DM Sans | `--text-base` | 16px | `--font-weight-regular` | 400 | `--leading-normal` | 1.55 |
+| Label / caption / attribution / accent label | — | DM Sans | `--text-sm` | ~13px | `--font-weight-regular` | 400 | `--leading-snug` | 1.35 |
 
-Weights used in Phase 3: regular (400) for body/subline/caption, bold (700) for all headings.
-Medium (500) used only for gold accent labels (e.g., "View Gallery" link, section eyebrow text).
+**Weights used in Phase 3: regular (400) for body/subline/caption/accent labels, bold (700) for all headings.**
+Gold color (`--color-text-accent`) provides sufficient visual distinction for accent labels without requiring a separate weight.
+
+Notes on changes from initial draft:
+- `--text-md` (20px) removed. Hero subline and testimonial quote text use `--text-base` (16px) — this preserves a clean 4-step hierarchy (4xl → 3xl → base → sm) and aligns with the luxury aesthetic where restraint in scale signals confidence.
+- Medium weight (500) removed. Accent labels (gold section eyebrows, "View Gallery" link) use regular (400); color alone distinguishes them.
 
 Source: tokens.css type scale, typography.css utility classes, 03-CONTEXT.md D-03
 
@@ -84,7 +89,8 @@ All values reference semantic tokens from `tokens.css`. No hardcoded hex values 
 | Tertiary — deep overlay | `--color-bg-overlay` | `#161512` | Hero image dark overlay to ensure text contrast |
 | Accent (10%) — gold | `--color-accent` | `#c8943a` | See accent reserved-for list below |
 | Accent hover | `--color-accent-hover` | `#b8831f` | Hover state on all gold elements |
-| Accent border/glow | `--color-accent-border` | `#e6c97a` | Card hover border, decorative quotation marks |
+| Accent border/glow | `--color-accent-border` | `#e6c97a` | Card hover border (focus outlines), decorative quotation marks |
+| Accent muted | `--color-accent-muted` | `#d4aa5a` | Subtle hover borders on category cards and Swiper pagination dot hover — lighter than `--color-accent`, more muted than `--color-accent-border` |
 | Text primary | `--color-text-primary` | `#f9f5ee` | Hero headline, section headings, testimonial quote text |
 | Text secondary | `--color-text-secondary` | `#e8e2d6` | Hero subline, body copy, testimonial attribution |
 | Text muted | `--color-text-muted` | `#c8bfaf` | Captions, placeholder labels, Swiper dot inactive |
@@ -120,7 +126,7 @@ Source: tokens.css, product-card.css hover pattern (D-10 in 03-CONTEXT.md), 03-C
 | Layout | Flexbox, `align-items: center`, content centered horizontally and vertically |
 | Content padding-top | `--space-20` (80px) — clears transparent header without hard-coding header height |
 | Headline | `<h1>` with `.hc-text-display` — "The Standard in Wholesale Hair" |
-| Subline | `<p>` with `.hc-text-body--large` — "Premium sourcing. Salon-grade results. Built for professionals." |
+| Subline | `<p>` with `.hc-text-body` at `--text-base` — "Premium sourcing. Salon-grade results. Built for professionals." |
 | Primary CTA | `<a href="#hc-collections">` — button class `.hc-btn .hc-btn--primary`, label "Browse Collections" |
 | CTA margin-top | `--space-8` (32px) from subline |
 | Scroll indicator | Optional: subtle animated chevron-down at bottom center, `--color-text-muted` |
@@ -141,7 +147,7 @@ Source: tokens.css, product-card.css hover pattern (D-10 in 03-CONTEXT.md), 03-C
 | Card hover | `transform: translateY(-4px)`, `box-shadow: 0 8px 32px rgba(200,148,58,0.18)`, `border-color: var(--color-accent-muted)` — identical pattern to `.hc-product-card:hover` (D-10) |
 | Card hover transition | `var(--transition-normal)` (250ms ease) |
 | Card content | Image + collection name only — no descriptions, no counts (D-09) |
-| Collection name | `<p>` DM Sans, `--text-base`, `--font-weight-semibold` (600), `--color-text-primary`, centered below image |
+| Collection name | `<p>` DM Sans, `--text-base`, `--font-weight-regular` (400), `--color-text-primary`, centered below image |
 | Image placeholder | CSS gradient fills using `--color-bg-input` to `--color-bg-elevated` with a centered collection initial — until real photography is available |
 | Collection types | Micro-Bead, Hand-Tied Weft, Poly, Curly, Extra Body Wave, Layered, Premium, Special (D-06) |
 | Card link | `<a href="/collection.html?type={slug}">` for future collection page filter integration |
@@ -157,12 +163,14 @@ Source: tokens.css, product-card.css hover pattern (D-10 in 03-CONTEXT.md), 03-C
 | Swiper modules | `Navigation`, `Pagination`, `A11y` — import only these three (CLAUDE.md directive) |
 | Slides per view | 1 — one testimonial visible at a time (D-11) |
 | Navigation | Prev/Next arrow buttons, `--color-text-muted` default, `--color-accent` hover |
+| Navigation prev button | `<button class="swiper-button-prev" aria-label="Previous testimonial">` |
+| Navigation next button | `<button class="swiper-button-next" aria-label="Next testimonial">` |
 | Pagination | Dot indicators below the slide — inactive `--color-border`, active `--color-text-accent` (gold) |
 | Testimonial content | No photos (D-12) |
 | Quote mark | Decorative oversized `"` character, Playfair Display, `--text-4xl`, `--color-accent`, `opacity: 0.6` |
-| Quote text | `<blockquote>` DM Sans, `--text-md` (20px), `--font-weight-regular`, `--color-text-primary`, `--leading-relaxed` (1.75) |
-| Attribution name | `<cite>` DM Sans, `--text-base`, `--font-weight-semibold`, `--color-text-primary` |
-| Attribution salon | DM Sans, `--text-sm`, `--font-weight-regular`, `--color-text-muted` |
+| Quote text | `<blockquote>` DM Sans, `--text-base` (16px), `--font-weight-regular` (400), `--color-text-primary`, `--leading-relaxed` (1.75) |
+| Attribution name | `<cite>` DM Sans, `--text-base`, `--font-weight-regular` (400), `--color-text-primary` |
+| Attribution salon | DM Sans, `--text-sm`, `--font-weight-regular` (400), `--color-text-muted` |
 | Attribution format | "Jane Smith — The Style Studio, Toronto, ON" |
 | Slide count | 4 testimonials (D-14) |
 | Max width (slide) | 720px, centered |
