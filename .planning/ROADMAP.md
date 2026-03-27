@@ -62,8 +62,12 @@ Plans:
   2. A visitor can visually browse all product extension types (Micro-Bead, Hand-Tied Weft, Poly, Curly, etc.) in a grid layout without leaving the homepage
   3. A visitor sees testimonials from named salon owners with their salon affiliations — not anonymous star ratings
   4. A visitor sees a lookbook or editorial section with styled looks that communicates the visual quality of H&C extensions
-**Plans**: TBD
+**Plans**: 2 plans
 **UI hint**: yes
+
+Plans:
+- [ ] 03-01-PLAN.md — Hero banner with brand statement and CTA, collection browsing grid with 8 category cards
+- [ ] 03-02-PLAN.md — Testimonials Swiper carousel, lookbook editorial grid, visual verification checkpoint
 
 ### Phase 4: Collection Page
 **Goal**: A wholesale buyer can browse the product catalog and narrow it to exactly the extension type they need using filter controls
@@ -120,7 +124,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete   | 2026-03-26 |
 | 2. Global Components | 2/2 | Complete   | 2026-03-27 |
-| 3. Homepage | 0/TBD | Not started | - |
+| 3. Homepage | 0/2 | Not started | - |
 | 4. Collection Page | 0/TBD | Not started | - |
 | 5. Product Detail Page | 0/TBD | Not started | - |
 | 6. About & Education | 0/TBD | Not started | - |
