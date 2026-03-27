@@ -22,8 +22,8 @@ The site must make Hair & Compounds feel like the premium, trustworthy wholesale
 - [ ] Collection page with product grid and filtering
 - [ ] Product detail page with images, variants, and add-to-cart
 - [ ] About / Our Story page with brand story, lab, production, quality messaging
-- [ ] Responsive design (mobile, tablet, desktop)
-- [ ] Navigation with links to collections, guides, about, contact
+- [x] Responsive design (mobile, tablet, desktop) — Validated in Phase 2: Global Components (header, footer, product card all responsive at 375px/768px/1440px)
+- [x] Navigation with links to collections, guides, about, contact — Validated in Phase 2: Global Components (sticky header with nav links, hamburger mobile menu, footer nav)
 
 ### Out of Scope
 
@@ -58,6 +58,8 @@ The site must make Hair & Compounds feel like the premium, trustworthy wholesale
 | Dark & gold color scheme | Premium luxury positioning for wholesale hair extension brand | Validated Phase 1 |
 | Smooth scroll animations over dramatic 3D effects | Feels premium without being overwhelming; better performance | — Pending |
 | 4 core pages for v1 mock | Homepage, Collection, Product Detail, About cover the key user journeys | — Pending |
+| Guides + Contact stub shells | Each nav link needs its own page even before Phase 6 content | Added Phase 2 |
+| data-nav active link detection | Pathname matching fails when multiple pages share href; data attributes disambiguate | Added Phase 2 |
 
 ## Evolution
 
@@ -77,4 +79,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-03-26 after Phase 1 completion*
+*Last updated: 2026-03-27 after Phase 2 completion*
