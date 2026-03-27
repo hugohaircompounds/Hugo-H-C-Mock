@@ -17,8 +17,8 @@ Requirements for the static mock release. Each maps to roadmap phases.
 ### Navigation & Layout
 
 - [ ] **NAV-01**: User sees a sticky navigation bar that is transparent over the hero and transitions to solid dark on scroll
-- [ ] **NAV-02**: Site is fully responsive across mobile (375px), tablet (768px), and desktop (1440px) breakpoints
-- [ ] **NAV-03**: User sees a footer with navigation links to all major sections, social media icons, and dark & gold styling
+- [x] **NAV-02**: Site is fully responsive across mobile (375px), tablet (768px), and desktop (1440px) breakpoints
+- [x] **NAV-03**: User sees a footer with navigation links to all major sections, social media icons, and dark & gold styling
 - [ ] **NAV-04**: User sees a persistent "Get a Quote" CTA button that remains visible while browsing
 
 ### Homepage
@@ -107,8 +107,8 @@ Which phases cover which requirements. Updated during roadmap creation.
 | FOUND-03 | Phase 1 | Complete |
 | FOUND-04 | Phase 1 | Complete |
 | NAV-01 | Phase 2 | Pending |
-| NAV-02 | Phase 2 | Pending |
-| NAV-03 | Phase 2 | Pending |
+| NAV-02 | Phase 2 | Complete |
+| NAV-03 | Phase 2 | Complete |
 | NAV-04 | Phase 2 | Pending |
 | HOME-01 | Phase 3 | Pending |
 | HOME-02 | Phase 3 | Pending |

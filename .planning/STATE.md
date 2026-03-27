@@ -2,15 +2,15 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: executing
-stopped_at: "Completed 02-01-PLAN.md"
-last_updated: "2026-03-27T15:43:00.000Z"
-last_activity: 2026-03-27 -- Phase 02 Plan 01 completed (sticky header component)
+status: verifying
+stopped_at: "Checkpoint: awaiting visual verification at Task 3 of 02-02-PLAN.md"
+last_updated: "2026-03-27T15:51:52.138Z"
+last_activity: 2026-03-27
 progress:
   total_phases: 7
-  completed_phases: 1
+  completed_phases: 2
   total_plans: 4
-  completed_plans: 3
+  completed_plans: 4
   percent: 14
 ---
 
@@ -27,8 +27,8 @@ See: .planning/PROJECT.md (updated 2026-03-26)
 
 Phase: 02 (global-components) — EXECUTING
 Plan: 2 of 2
-Status: Executing Phase 02 — Plan 01 complete, Plan 02 queued
-Last activity: 2026-03-27 -- Phase 02 Plan 01 complete (sticky header component)
+Status: Phase complete — ready for verification
+Last activity: 2026-03-27
 
 Progress: [█░░░░░░░░░] 14%
 
@@ -56,6 +56,7 @@ Progress: [█░░░░░░░░░] 14%
 | Phase 01-foundation P01 | 4min | 2 tasks | 17 files |
 | Phase 01-foundation P02 | 4min | 2 tasks | 7 files |
 | Phase 02-global-components P01 | 2min | 2 tasks | 9 files |
+| Phase 02-global-components P02 | 3min | 2 tasks | 10 files |
 
 ## Accumulated Context
 
@@ -76,6 +77,8 @@ Recent decisions affecting current work:
 - [Phase 02-global-components P01]: Mobile overlay uses CSS display:none->flex toggle (not visibility) so stagger keyframes replay on every open across all browsers
 - [Phase 02-global-components P01]: Scroll threshold derived from first hero section offsetHeight (falls back to 80px) — keeps header transparent across full hero on any page height
 - [Phase 02-global-components P01]: About/Guides/Contact nav links point to /page.html until dedicated pages built in Phase 6
+- [Phase 02-global-components]: Footer HTML inlined into each page shell (not included via JS) to maintain zero-JS-dependency for content and align with Shopify Liquid section pattern
+- [Phase 02-global-components]: Product card swatch color values are hardcoded hex in style= attributes because swatches are data-driven in production — the snippet is a reference template only
 
 ### Pending Todos
 
@@ -89,6 +92,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-27T15:43:00.000Z
-Stopped at: "Completed 02-01-PLAN.md"
-Resume file: .planning/phases/02-global-components/02-02-PLAN.md
+Last session: 2026-03-27T15:51:52.133Z
+Stopped at: Checkpoint: awaiting visual verification at Task 3 of 02-02-PLAN.md
+Resume file: None

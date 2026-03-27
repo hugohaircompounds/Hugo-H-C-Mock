@@ -13,7 +13,7 @@ Build a premium static HTML/CSS/JS mock of haircompounds.com — foundation firs
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Foundation** - Design token system, Vite build tooling, Shopify-mirror file structure, global shell (completed 2026-03-26)
-- [ ] **Phase 2: Global Components** - Sticky header, footer, product card snippet — shared across all pages
+- [x] **Phase 2: Global Components** - Sticky header, footer, product card snippet — shared across all pages (completed 2026-03-27)
 - [ ] **Phase 3: Homepage** - Hero, collection grid, testimonials, lookbook — primary stakeholder review artifact
 - [ ] **Phase 4: Collection Page** - Product grid with faceted filter controls
 - [ ] **Phase 5: Product Detail Page** - Image gallery, variant pickers, mock add-to-cart
@@ -50,8 +50,8 @@ Plans:
 **UI hint**: yes
 
 Plans:
-- [ ] 02-01-PLAN.md — Sticky header with scroll transition, desktop nav, mobile hamburger + overlay, CTA
-- [ ] 02-02-PLAN.md — Footer with 4-column grid and social icons, product card snippet, visual verification
+- [x] 02-01-PLAN.md — Sticky header with scroll transition, desktop nav, mobile hamburger + overlay, CTA
+- [x] 02-02-PLAN.md — Footer with 4-column grid and social icons, product card snippet, visual verification
 
 ### Phase 3: Homepage
 **Goal**: A visitor landing on the homepage immediately experiences the luxury brand identity and can navigate to any key section of the site
@@ -119,7 +119,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete   | 2026-03-26 |
-| 2. Global Components | 0/2 | Not started | - |
+| 2. Global Components | 2/2 | Complete   | 2026-03-27 |
 | 3. Homepage | 0/TBD | Not started | - |
 | 4. Collection Page | 0/TBD | Not started | - |
 | 5. Product Detail Page | 0/TBD | Not started | - |
