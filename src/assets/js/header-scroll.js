@@ -16,14 +16,17 @@ window.addEventListener('scroll', onScroll, { passive: true });
 onScroll(); // Set correct state on page load (handles mid-page refresh)
 
 // Active nav link detection — D-05
-document.querySelectorAll('.hc-nav__link').forEach(link => {
-  const href = link.getAttribute('href');
-  const path = window.location.pathname;
-  if (href === path || path.endsWith(href.replace('/', ''))) {
-    link.classList.add('hc-nav__link--active');
-    link.setAttribute('aria-current', 'page');
-  }
-});
+// Uses data-nav attribute to disambiguate links that share the same href
+// (About, Guides, Contact all point to /page.html until Phase 6 creates dedicated pages)
+const currentNav = document.documentElement.getAttribute('data-current-nav');
+if (currentNav) {
+  document.querySelectorAll('.hc-nav__link').forEach(link => {
+    if (link.getAttribute('data-nav') === currentNav) {
+      link.classList.add('hc-nav__link--active');
+      link.setAttribute('aria-current', 'page');
+    }
+  });
+}
 
 // CTA smart navigation — D-15
 const cta = document.querySelector('.hc-header__cta-desktop');
