@@ -5,6 +5,7 @@ status: draft
 shadcn_initialized: false
 preset: none
 created: 2026-03-27
+revised: 2026-03-27
 ---
 
 # Phase 2 — UI Design Contract: Global Components
@@ -56,25 +57,29 @@ Exceptions:
 
 All sizes reference existing `--text-*` tokens. All weights reference existing `--font-weight-*` tokens.
 
+Exactly 4 sizes and 2 weights are declared. No other sizes or weights may be used in this phase.
+
 | Role | Token | Size | Weight | Font Family | Line Height |
 |------|-------|------|--------|-------------|-------------|
 | Body / nav links | `--text-base` | 16px | 400 (`--font-weight-regular`) | DM Sans Variable | 1.55 (`--leading-normal`) |
-| Label / swatch overflow / card price | `--text-sm` | ~12.8px | 400 (`--font-weight-regular`) | DM Sans Variable | 1.35 (`--leading-snug`) |
-| Card product name | `--text-md` | 20px | 600 (`--font-weight-semibold`) | DM Sans Variable | 1.35 (`--leading-snug`) |
+| Label / swatch overflow / card price / footer copyright | `--text-sm` | ~12.8px | 400 (`--font-weight-regular`) | DM Sans Variable | 1.35 (`--leading-snug`) |
+| Card product name | `--text-md` | 20px | 700 (`--font-weight-bold`) | DM Sans Variable | 1.35 (`--leading-snug`) |
 | Wordmark / mobile menu links | `--text-xl` | ~31.3px | 700 (`--font-weight-bold`) | Playfair Display Variable | 1.15 (`--leading-tight`) |
 
 Usage rules:
 - Nav links: `--text-base` / 400 / DM Sans — rendered as `<a>` inside `<nav>`
 - Wordmark "HAIR & COMPOUNDS": `--text-xl` / 700 / Playfair Display — D-01
 - Mobile menu links (full-screen overlay): `--text-xl` / 700 / Playfair Display — large, centered, luxury feel — D-09
-- Product card name: `--text-md` / 600 / DM Sans — prominent but not heading-level
+- Product card name: `--text-md` / 700 / DM Sans — prominent sub-heading weight
 - Product card price range: `--text-sm` / 400 / DM Sans, color `--color-text-secondary`
-- Swatch overflow indicator ("+N"): `--text-xs` / 400 / DM Sans, color `--color-text-muted`
-- Footer column headings: `--text-base` / 600 / DM Sans, color `--color-text-primary`, letter-spacing 0.08em uppercase
+- Swatch overflow indicator ("+N"): `--text-sm` / 400 / DM Sans, color `--color-text-muted`
+- Footer column headings: `--text-base` / 700 / DM Sans, color `--color-text-primary`, letter-spacing 0.08em uppercase
 - Footer links: `--text-sm` / 400 / DM Sans, color `--color-text-secondary`
-- CTA button label: `--text-sm` / 600 / DM Sans — compact, fits in nav bar
+- Footer copyright line: `--text-sm` / 400 / DM Sans, color `--color-text-muted`
+- CTA button label: `--text-sm` / 400 / DM Sans — gold fill provides sufficient emphasis; weight not required
 
 > Source: tokens.css (extracted), CONTEXT.md D-01, D-08, D-09, D-20, D-24; defaults applied for footer and CTA sizing.
+> Revised: dropped `--text-xs` (was 5th size — exceeds max 4); dropped `--font-weight-semibold` 600 (was 3rd weight — exceeds max 2). CTA → 400, card name → 700, footer headings → 700.
 
 ---
 
@@ -92,7 +97,7 @@ All values map to semantic tokens from `src/assets/css/tokens.css`.
 | Accent border | `--color-accent-border` | `#e6c97a` | Active nav link underline |
 | Text primary | `--color-text-primary` | `#f9f5ee` | All primary body and heading text |
 | Text secondary | `--color-text-secondary` | `#e8e2d6` | Card price range, footer links, nav links (non-active) |
-| Text muted | `--color-text-muted` | `#c8bfaf` | Swatch overflow "+N" label, disabled states |
+| Text muted | `--color-text-muted` | `#c8bfaf` | Swatch overflow "+N" label, footer copyright, disabled states |
 | Border | `--color-border` | `#3d3b37` | Card borders, footer column dividers |
 | Overlay background | `--color-bg-overlay` | `#161512` | Mobile menu full-screen overlay base |
 | Destructive | none in this phase | — | No destructive actions in Phase 2 |
@@ -157,7 +162,7 @@ Accent must NOT appear on: inactive nav links, card backgrounds, footer backgrou
 - Background: `--color-accent`
 - Background hover: `--color-accent-hover`
 - Text: `--color-bg-primary` (dark) — ensures contrast on gold fill
-- Font: `--text-sm` / `--font-weight-semibold` / DM Sans
+- Font: `--text-sm` / `--font-weight-regular` / DM Sans — gold fill provides sufficient emphasis
 - Padding: `--space-2` vertical (8px), `--space-6` horizontal (24px)
 - Border-radius: `--radius-md` (8px) — default; luxury roundness without pill shape
 - Transition: `background-color var(--transition-fast)`
@@ -204,10 +209,10 @@ Accent must NOT appear on: inactive nav links, card backgrounds, footer backgrou
 **Column 1 — Brand:**
 - Wordmark "HAIR & COMPOUNDS" in `--font-display` / `--text-md` / bold
 - Tagline: "Premium Wholesale Hair Extensions" — `--text-sm` / `--font-weight-regular` / `--color-text-secondary`
-- Copyright: "© 2026 Hair & Compounds. All rights reserved." — `--text-xs` / `--color-text-muted`
+- Copyright: "© 2026 Hair & Compounds. All rights reserved." — `--text-sm` / 400 / `--color-text-muted`
 
 **Column 2 — Quick Links:** — D-16
-- Heading: "QUICK LINKS" — `--text-sm` / 600 / uppercase / letter-spacing 0.08em
+- Heading: "QUICK LINKS" — `--text-base` / 700 / uppercase / letter-spacing 0.08em
 - Links: Home, Collections, About, Guides
 
 **Column 3 — Customer Care:** — D-16
@@ -249,7 +254,7 @@ No newsletter signup — D-18.
 
 **Content section (below image):**
 - Padding: `--space-4` (16px) on all sides
-- Product name: `--text-md` / `--font-weight-semibold` / `--color-text-primary` / `--leading-snug`
+- Product name: `--text-md` / `--font-weight-bold` / `--color-text-primary` / `--leading-snug`
 - Price range: `--text-sm` / 400 / `--color-text-secondary` — e.g. "From $85.00"
 - Gap between name and price: `--space-1` (4px)
 - Gap between price and swatch row: `--space-3` (12px)
@@ -259,7 +264,7 @@ No newsletter signup — D-18.
 - Border: `1px solid --color-border` (contrast against dark card)
 - Max visible: 5 swatches
 - Gap between swatches: `--space-1` (4px)
-- Overflow indicator "+N": `--text-xs` / `--color-text-muted` / DM Sans, vertically centered with swatch row
+- Overflow indicator "+N": `--text-sm` / 400 / `--color-text-muted` / DM Sans, vertically centered with swatch row
 - Swatch data: inline `style="background-color: {hex}"` on each circle element
 
 ---
@@ -310,10 +315,17 @@ No newsletter signup — D-18.
 | Empty state (product card — no image) | No empty state: Phase 2 uses placeholder image `src/assets/images/placeholder-product.jpg`; real images supplied in Phase 3+ |
 | Error state | Not applicable in Phase 2 — no form submission or dynamic data in header/footer/card |
 | Destructive actions | None in Phase 2 |
+| Hamburger button `aria-label` (closed state) | `aria-label="Open navigation menu"` on the `<button>` element |
+| Hamburger button `aria-label` (open state) | Toggle to `aria-label="Close navigation menu"` via JavaScript when overlay is open |
+| Social icon — Instagram | `aria-label="Instagram"` on the `<a>` wrapper (or `<title>Instagram</title>` inside the SVG) |
+| Social icon — Facebook | `aria-label="Facebook"` on the `<a>` wrapper (or `<title>Facebook</title>` inside the SVG) |
+| Social icon — TikTok | `aria-label="TikTok"` on the `<a>` wrapper (or `<title>TikTok</title>` inside the SVG) |
+| Social icon — YouTube | `aria-label="YouTube"` on the `<a>` wrapper (or `<title>YouTube</title>` inside the SVG) |
 
 No confirmation dialogs, no error messages, no destructive actions in this phase.
 
 > Source: CONTEXT.md D-01, D-02, D-13, D-14, D-16, D-17, D-18; defaults applied for footer copy specifics.
+> Revised: added aria-labels for hamburger button and 4 social icons (icon-only elements require accessible labels — WCAG 4.1.2 Name, Role, Value).
 
 ---
 
@@ -365,4 +377,5 @@ New CSS files (`header.css`, `footer.css`, `product-card.css`) must be imported 
 
 *Phase: 02-global-components*
 *UI-SPEC created: 2026-03-27*
+*UI-SPEC revised: 2026-03-27 — fixed typography (4 sizes, 2 weights), added aria-labels for icon-only elements*
 *Sources: CONTEXT.md (25 decisions consumed), tokens.css (full token extract), REQUIREMENTS.md (NAV-01 – NAV-04), ROADMAP.md §Phase 2*
