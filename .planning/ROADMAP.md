@@ -46,8 +46,12 @@ Plans:
   2. Viewing the site on a 375px-wide phone, a 768px tablet, and a 1440px desktop produces a usable layout at all three breakpoints with no horizontal overflow
   3. The footer is visible at the bottom of every page with navigation links, social icons, and consistent dark & gold styling
   4. A "Get a Quote" CTA button remains visible while scrolling through any page
-**Plans**: TBD
+**Plans**: 2 plans
 **UI hint**: yes
+
+Plans:
+- [ ] 02-01-PLAN.md — Sticky header with scroll transition, desktop nav, mobile hamburger + overlay, CTA
+- [ ] 02-02-PLAN.md — Footer with 4-column grid and social icons, product card snippet, visual verification
 
 ### Phase 3: Homepage
 **Goal**: A visitor landing on the homepage immediately experiences the luxury brand identity and can navigate to any key section of the site
@@ -110,12 +114,12 @@ Plans:
 ## Progress
 
 **Execution Order:**
-Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6 → 7
+Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete   | 2026-03-26 |
-| 2. Global Components | 0/TBD | Not started | - |
+| 2. Global Components | 0/2 | Not started | - |
 | 3. Homepage | 0/TBD | Not started | - |
 | 4. Collection Page | 0/TBD | Not started | - |
 | 5. Product Detail Page | 0/TBD | Not started | - |
